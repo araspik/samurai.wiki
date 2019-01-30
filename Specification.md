@@ -135,7 +135,7 @@ itself, this leads to an infinite loop, and so is not allowed.
 
 ### Begin
 The application begins with some options, a command, and additional arguments
-to that command (if any).
+to that command (if any).  
 First, options are parsed (using `getopt`). Some global options are:
 * `-f|--file PATH`: Selects the path to the `SMakefile` to be used.
 * `-v|--verbose [SEC]`: Increases amount of output, optionally for a specific
