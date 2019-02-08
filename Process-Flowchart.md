@@ -5,7 +5,6 @@
   * Build
     - Find, parse SMakefile
       - Not found: Print error and fail
-    - Find targets
     - Recursively add 'virtual dependencies' of targets
       + Ignore declared dependencies
       + Use hash table keyed by target name to prevent infinite recursion in
@@ -27,7 +26,6 @@
   * Info
     - Find, parse SMakefile
       - Not found: Print error and fail
-    - Find targets
     - For each target:
       - Collect parsed info
       - Get target status:
